@@ -1,0 +1,17 @@
+{
+ "name": "vlm_janus",
+ "group": "VLM_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.415,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.26,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 15:24",
+ "notes": "Janus 1.3B (Wu et al. 2024), authors' janus package; weights deepseek-ai/Janus-1.3B; code https://github.com/deepseek-ai/Janus; shape 0.760, relation 0.070; parsable replies 200/200; seed 777"
+}
